@@ -1,6 +1,9 @@
 import json  # We need this to read and write JSON data (for our database and AI output)
+from dotenv import load_dotenv
 from openai import OpenAI  # The industry standard AI library
 import os
+
+load_dotenv()
 
 # ==========================================
 # SETUP: THE UNIVERSAL REMOTE
