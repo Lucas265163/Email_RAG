@@ -1,3 +1,30 @@
-*.json
+# ===== CHANGED: expanded from 3 lines to a proper Python .gitignore =====
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
 .venv/
+venv/
+
+# Environment variables (secrets)
 .env
+
+# Generated data (re-created by running Phase 1)
+email_database.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+test.ipynb

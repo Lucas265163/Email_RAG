@@ -1,0 +1,37 @@
+[
+    {
+        "id": "email_001",
+        "sender": "Professor Smith",
+        "date": "2026-02-28",
+        "subject": "Final Project Assignment",
+        "body": "Hello class, your final assignment is to write a 5-page paper on the Ethics of Artificial Intelligence. It must include 3 academic sources. The strict deadline is this Friday at 11:59 PM. No extensions will be granted. Please submit via the course portal."
+    },
+    {
+        "id": "email_002",
+        "sender": "Nike Promotional",
+        "date": "2026-02-28",
+        "subject": "HUGE SALE!",
+        "body": "Don't miss out! All running shoes are 50% off for the next 24 hours. Click here to buy now!"
+    },
+    {
+        "id": "email_003",
+        "sender": "Mom",
+        "date": "2026-02-28",
+        "subject": "Dinner this weekend?",
+        "body": "Hi honey, are you still coming over for dinner on Sunday? Let me know if you want me to make lasagna or chicken. Love you!"
+    },
+    {
+        "id": "email_004",
+        "sender": "Team Lead - Sarah",
+        "date": "2026-02-27",
+        "subject": "Sprint Retrospective Notes",
+        "body": "Hi team, here are the action items from today's retro: 1) Improve test coverage for the auth module, 2) Migrate CI pipeline to GitHub Actions, 3) Schedule a design review for the new dashboard. Please update your tickets by EOD Wednesday."
+    },
+    {
+        "id": "email_005",
+        "sender": "AWS Notifications",
+        "date": "2026-02-28",
+        "subject": "Your AWS Bill for February",
+        "body": "Your total AWS charges for February 2026 are $47.23. This includes EC2 ($32.10), S3 ($8.50), and Lambda ($6.63). Payment will be processed automatically. View your detailed bill in the AWS Console."
+    }
+]
